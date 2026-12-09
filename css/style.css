@@ -12,32 +12,43 @@
   --bg-pure-white: #FFFFFF;
   --bg-light-gray: #F8FAFC;
   --bg-slate-gray: #F1F5F9;
-  --bg-warm-tint: #FFFBF7;        /* Subtle warm clinical tint */
-  
+  --bg-warm-tint: #FFFBF7;
+  /* Subtle warm clinical tint */
+
   /* Authentic Sen Diagnostics Midnight Navy & Charcoal */
-  --bg-sen-navy: #0C2340;         /* Authentic Sen deep navy */
-  --bg-sen-navy-dark: #071629;    /* Ultra deep base */
-  --bg-charcoal: #111827;         /* High-contrast charcoal */
-  --bg-charcoal-card: #1F2937;    /* Slate black card */
+  --bg-sen-navy: #0C2340;
+  /* Authentic Sen deep navy */
+  --bg-sen-navy-dark: #071629;
+  /* Ultra deep base */
+  --bg-charcoal: #111827;
+  /* High-contrast charcoal */
+  --bg-charcoal-card: #1F2937;
+  /* Slate black card */
 
   /* Authentic Sen Diagnostics Accents */
-  --color-sen-orange: #F37021;     /* Signature Sen Bright Orange */
+  --color-sen-orange: #F37021;
+  /* Signature Sen Bright Orange */
   --color-sen-orange-hover: #E05A0C;
   --color-sen-orange-dark: #C2410C;
   --color-sen-orange-light: #FFF2E8;
   --color-sen-orange-glow: rgba(243, 112, 33, 0.35);
 
-  --color-hospital-blue: #0284C7;  /* Medical Clinical Blue */
+  --color-hospital-blue: #0284C7;
+  /* Medical Clinical Blue */
   --color-hospital-blue-dark: #0369A1;
   --color-hospital-blue-light: #E0F2FE;
-  
-  --color-verified-green: #059669; /* NABL Emerald / WhatsApp */
+
+  --color-verified-green: #059669;
+  /* NABL Emerald / WhatsApp */
   --color-verified-green-light: #D1FAE5;
 
   /* High Contrast Typography */
-  --text-charcoal-dark: #0F172A;   /* Headings */
-  --text-charcoal-body: #334155;   /* Clinical body */
-  --text-charcoal-muted: #64748B;  /* Secondary text */
+  --text-charcoal-dark: #0F172A;
+  /* Headings */
+  --text-charcoal-body: #334155;
+  /* Clinical body */
+  --text-charcoal-muted: #64748B;
+  /* Secondary text */
   --text-on-dark: #F8FAFC;
   --text-on-dark-muted: #94A3B8;
 
@@ -65,7 +76,9 @@
 }
 
 /* Base Reset & Medical Clean Typography */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -90,7 +103,12 @@ body {
   -webkit-tap-highlight-color: transparent;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
   color: var(--text-charcoal-dark);
   font-weight: 700;
@@ -236,7 +254,8 @@ a:hover {
   transition: var(--transition-fast);
 }
 
-.nav-link-btn:hover, .nav-link-btn.active {
+.nav-link-btn:hover,
+.nav-link-btn.active {
   color: var(--color-hospital-blue);
 }
 
@@ -254,7 +273,9 @@ a:hover {
 /* ==========================================================================
    Buttons (Authentic Sen Orange, Navy & White with iOS Touch Optimization)
    ========================================================================== */
-.btn-hospital-primary, .btn-hospital-orange, .btn-main {
+.btn-hospital-primary,
+.btn-hospital-orange,
+.btn-main {
   background: linear-gradient(135deg, #F37021 0%, #EA580C 100%);
   color: #FFFFFF !important;
   font-weight: 700;
@@ -273,13 +294,17 @@ a:hover {
   user-select: none;
 }
 
-.btn-hospital-primary:hover, .btn-hospital-orange:hover, .btn-main:hover {
+.btn-hospital-primary:hover,
+.btn-hospital-orange:hover,
+.btn-main:hover {
   background: linear-gradient(135deg, #FF7B2E 0%, #D9480F 100%);
   transform: translateY(-2px);
   box-shadow: 0 10px 25px rgba(243, 112, 33, 0.45);
 }
 
-.btn-hospital-primary:active, .btn-hospital-orange:active, .btn-main:active {
+.btn-hospital-primary:active,
+.btn-hospital-orange:active,
+.btn-main:active {
   transform: translateY(1px);
   box-shadow: 0 3px 10px rgba(243, 112, 33, 0.3);
 }
@@ -357,8 +382,15 @@ a:hover {
 }
 
 @keyframes typewriter-blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
 }
 
 /* ==========================================================================
@@ -423,7 +455,8 @@ a:hover {
   z-index: 1 !important;
 }
 
-.flip-card-3d-front, .flip-card-3d-back {
+.flip-card-3d-front,
+.flip-card-3d-back {
   position: absolute;
   inset: 0;
   backface-visibility: hidden !important;
@@ -592,8 +625,15 @@ a:hover {
 }
 
 @keyframes flip-chip-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(243, 112, 33, 0.35); }
-  50% { box-shadow: 0 0 0 5px rgba(243, 112, 33, 0); }
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(243, 112, 33, 0.35);
+  }
+
+  50% {
+    box-shadow: 0 0 0 5px rgba(243, 112, 33, 0);
+  }
 }
 
 .flip-flop-indicator:hover {
@@ -964,7 +1004,8 @@ a:hover {
   -webkit-tap-highlight-color: transparent;
 }
 
-.category-pill-filter:hover, .category-pill-filter.active {
+.category-pill-filter:hover,
+.category-pill-filter.active {
   background: var(--color-sen-orange);
   color: #FFFFFF;
   border-color: var(--color-sen-orange);
@@ -1096,12 +1137,14 @@ a:hover {
     right: -20px;
     left: auto;
   }
+
   .branch-right .tree-node-marker {
     left: -20px;
   }
 }
 
-.tree-node-marker:hover, .tree-branch-item.tree-active .tree-node-marker {
+.tree-node-marker:hover,
+.tree-branch-item.tree-active .tree-node-marker {
   transform: scale(1.3);
   background: #F37021;
   color: #FFFFFF;
@@ -1185,7 +1228,8 @@ a:hover {
   -webkit-tap-highlight-color: transparent;
 }
 
-.tree-year-pill:hover, .tree-year-pill.active {
+.tree-year-pill:hover,
+.tree-year-pill.active {
   background: #F37021;
   color: #FFFFFF;
   border-color: #F37021;
@@ -1305,7 +1349,9 @@ a:hover {
 }
 
 /* Floating WhatsApp Button */
-.floating-whatsapp-widget {
+.floating-whatsapp-widget,
+.btn-floating-whatsapp,
+.whatsapp-float {
   position: fixed;
   bottom: 2rem;
   right: 2rem;
@@ -1322,9 +1368,13 @@ a:hover {
   z-index: 1500;
   text-decoration: none;
   transition: var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 
-.floating-whatsapp-widget:hover {
+.floating-whatsapp-widget:hover,
+.btn-floating-whatsapp:hover,
+.whatsapp-float:hover {
   transform: scale(1.1) translateY(-3px);
   color: #FFFFFF;
 }
@@ -1373,20 +1423,25 @@ a:hover {
   .top-clinical-bar {
     display: none;
   }
+
   .nav-links-menu {
     display: none;
   }
+
   .timeline-vertical-line::before {
     left: 20px;
   }
+
   .timeline-event-card {
     flex-direction: column !important;
     align-items: flex-start;
     padding-left: 55px;
   }
+
   .timeline-event-box {
     width: 100%;
   }
+
   .timeline-event-node {
     left: 20px;
     transform: none;
@@ -1528,9 +1583,17 @@ a:hover {
 }
 
 @keyframes mobile-pulse {
-  0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.6); }
-  70% { box-shadow: 0 0 0 10px rgba(255, 255, 255, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.6);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
 }
 
 /* ==========================================================================
@@ -1539,7 +1602,9 @@ a:hover {
    ========================================================================== */
 
 /* Universal Box Model & Viewport Reset */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   -webkit-box-sizing: border-box;
 }
@@ -1569,7 +1634,11 @@ body {
 }
 
 /* Prevent accidental horizontal blowout across all devices */
-.site-wrapper, main, header, footer, section {
+.site-wrapper,
+main,
+header,
+footer,
+section {
   width: 100%;
   max-width: 100vw;
   overflow-x: clip;
@@ -1589,16 +1658,21 @@ body {
   body {
     padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)) !important;
   }
-  
+
   .mobile-sticky-action-bar {
     display: flex !important;
   }
-  
+
   /* Elevate floating WhatsApp button above sticky bar */
-  .whatsapp-float, #whatsapp-float, a[href*="whatsapp.com"] {
-    bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)) !important;
-    right: 1rem !important;
-    z-index: 80 !important;
+  .floating-whatsapp-widget,
+  .btn-floating-whatsapp,
+  .whatsapp-float {
+    bottom: calc(5.2rem + env(safe-area-inset-bottom, 0px)) !important;
+    right: 1.15rem !important;
+    width: 50px !important;
+    height: 50px !important;
+    font-size: 1.65rem !important;
+    z-index: 9990 !important;
   }
 
   /* Flip card touch optimization for smartphones */
@@ -1606,7 +1680,7 @@ body {
     height: 450px !important;
     touch-action: pan-y;
   }
-  
+
   /* Ensure package badges & parameter pills don't wrap awkwardly */
   .package-param-badge {
     font-size: 0.72rem;
@@ -1625,7 +1699,7 @@ body {
     padding-top: 0.5rem !important;
     padding-bottom: 0.5rem !important;
   }
-  
+
   .nav-container-flex {
     padding-left: 0.75rem !important;
     padding-right: 0.75rem !important;
@@ -1724,12 +1798,12 @@ body {
   }
 
   .top-bar-item {
-    align-items: center;
-    gap: 0.4rem;
-    color: #CBD5E1;
-    text-decoration: none;
-    transition: color 0.2s ease;
-    white-space: nowrap;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.4rem !important;
+    color: #CBD5E1 !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease !important;
   }
 
   .top-bar-item:hover {
@@ -1742,11 +1816,11 @@ body {
   body {
     padding-bottom: 0 !important;
   }
-  
+
   .mobile-sticky-action-bar {
     display: none !important;
   }
-  
+
   .floating-whatsapp-widget,
   .btn-floating-whatsapp,
   .whatsapp-float {
@@ -1759,8 +1833,8 @@ body {
   }
 
   .modal-card,
-  #bookingModal > div,
-  #holidayModal > div {
+  #bookingModal>div,
+  #holidayModal>div {
     max-height: 85vh !important;
   }
 }
@@ -1814,14 +1888,15 @@ body {
     padding: 0.55rem 0.75rem;
     gap: 0.25rem;
   }
-  
+
   .flip-card-3d-wrap {
     height: 470px !important;
   }
 }
 
 /* Table Responsive Scrolling for Clinical Test Lists on Touch Devices */
-.test-table-container, .table-responsive {
+.test-table-container,
+.table-responsive {
   width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
@@ -1925,7 +2000,9 @@ body {
    ========================================================================== */
 
 /* 1. Global Box Sizing & Fluid Viewport Boundaries */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -1935,7 +2012,6 @@ html {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden !important;
   overflow-x: clip !important;
   width: 100% !important;
   max-width: 100% !important;
@@ -1943,7 +2019,6 @@ html {
 }
 
 body {
-  overflow-x: hidden !important;
   overflow-x: clip !important;
   width: 100% !important;
   max-width: 100% !important;
@@ -1957,8 +2032,12 @@ body {
 }
 
 /* 2. Prevent iOS Safari Auto-Zoom on Form Inputs (<16px triggers zoom) */
-@media screen and (max-width: 768px) {
-  input, select, textarea, .input-field {
+@media screen and (max-width: 1023.98px) {
+
+  input,
+  select,
+  textarea,
+  .input-field {
     font-size: 16px !important;
     touch-action: manipulation;
   }
@@ -2011,6 +2090,7 @@ body {
     height: 38px !important;
     max-width: 135px !important;
   }
+
   .nav-container-flex {
     padding: 0.5rem 0.75rem !important;
   }
@@ -2021,6 +2101,7 @@ body {
     height: 32px !important;
     max-width: 115px !important;
   }
+
   .nav-container-flex {
     padding: 0.4rem 0.55rem !important;
   }
@@ -2031,7 +2112,7 @@ body {
   body {
     padding-bottom: calc(75px + env(safe-area-inset-bottom, 0px)) !important;
   }
-  
+
   .mobile-sticky-action-bar {
     display: flex !important;
     position: fixed !important;
@@ -2159,15 +2240,15 @@ body {
   .flip-card-3d-wrap {
     height: 470px !important;
   }
-  
+
   .mobile-action-tab {
     padding: 0.15rem 0.1rem !important;
   }
-  
+
   .mobile-tab-label {
     font-size: 0.58rem !important;
   }
-  
+
   .mobile-action-tab .mobile-tab-icon-wrap {
     width: 24px !important;
     height: 24px !important;
@@ -2181,7 +2262,8 @@ body {
 }
 
 /* 6. Touch-Friendly Table Scrolling for Clinical Directory (Android / iPhone) */
-.table-responsive, .test-table-container {
+.table-responsive,
+.test-table-container {
   width: 100% !important;
   max-width: 100% !important;
   overflow-x: auto !important;
@@ -2193,7 +2275,14 @@ body {
 }
 
 /* 7. Modal Dialogs Flawless Vertical Centering across Viewport Sizes */
-.modal-overlay, .hospital-modal-backdrop, .modal-backdrop, #bookingModal, #holidayModal, #booking-modal, #holiday-modal, #imageModal {
+.modal-overlay,
+.hospital-modal-backdrop,
+.modal-backdrop,
+#bookingModal,
+#holidayModal,
+#booking-modal,
+#holiday-modal,
+#imageModal {
   position: fixed !important;
   inset: 0 !important;
   width: 100% !important;
@@ -2208,14 +2297,23 @@ body {
 }
 
 /* 8. Container & Section Boundaries (Prevent Horizontal Drift) */
-main, section, header, footer, .site-wrapper, .max-w-7xl, .container {
+main,
+section,
+header,
+footer,
+.site-wrapper,
+.max-w-7xl,
+.container {
   box-sizing: border-box !important;
   width: 100% !important;
   max-width: 100% !important;
   overflow-x: clip !important;
 }
 
-img, video, canvas, svg {
+img,
+video,
+canvas,
+svg {
   max-width: 100% !important;
   height: auto;
 }
@@ -2233,7 +2331,16 @@ img, video, canvas, svg {
   gap: 0.65rem;
   cursor: pointer;
   user-select: none;
+  -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sen-ai-launcher.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.85);
 }
 
 .sen-ai-tooltip {
@@ -2298,9 +2405,12 @@ img, video, canvas, svg {
 }
 
 @keyframes senBotPulse {
-  0%, 100% {
+
+  0%,
+  100% {
     box-shadow: 0 10px 28px rgba(12, 35, 64, 0.35), 0 0 0 0 rgba(2, 132, 199, 0.45);
   }
+
   60% {
     box-shadow: 0 10px 28px rgba(12, 35, 64, 0.35), 0 0 0 12px rgba(2, 132, 199, 0);
   }
@@ -2423,7 +2533,9 @@ img, video, canvas, svg {
 
 .sen-ai-messages {
   flex: 1;
+  min-height: 0;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   padding: 0.9rem;
   background: #F8FAFC;
   display: flex;
@@ -2645,8 +2757,8 @@ img, video, canvas, svg {
   }
 
   .sen-ai-avatar-btn {
-    width: 54px;
-    height: 54px;
+    width: 52px;
+    height: 52px;
   }
 
   .sen-ai-tooltip {
@@ -2654,12 +2766,126 @@ img, video, canvas, svg {
   }
 
   .sen-ai-window {
-    bottom: calc(5.1rem + env(safe-area-inset-bottom, 0px));
-    right: 0.75rem;
-    left: 0.75rem;
+    z-index: 10010;
+    bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    right: max(0.75rem, env(safe-area-inset-right, 0px));
+    left: max(0.75rem, env(safe-area-inset-left, 0px));
     width: auto;
     max-width: none;
-    height: 70dvh;
-    max-height: calc(100dvh - 6.5rem);
+    height: min(76dvh, 560px);
+    max-height: calc(100dvh - 1.5rem - env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Touch Devices (iPhone / iPad / Android): Clean WebKit 3D Flip & No Sticky Hover */
+@media (hover: none) {
+  .flip-card-3d-wrap:hover {
+    transform: none;
+  }
+
+  .flip-card-3d-wrap:hover .flip-card-3d-front::after {
+    opacity: 0;
+  }
+}
+
+.flip-card-3d-wrap:not(.flipped) .flip-card-3d-back {
+  visibility: hidden;
+  transition: visibility 0s linear 0.32s;
+}
+
+.flip-card-3d-wrap.flipped .flip-card-3d-back {
+  visibility: visible;
+  transition: visibility 0s linear 0s;
+}
+
+.flip-card-3d-wrap.flipped .flip-card-3d-front {
+  visibility: hidden;
+  transition: visibility 0s linear 0.32s;
+}
+
+.flip-card-3d-wrap:not(.flipped) .flip-card-3d-front {
+  visibility: visible;
+  transition: visibility 0s linear 0s;
+}
+
+/* ==========================================================================
+   FULL-BLEED HERO AI DOCTOR BACKGROUND VIDEO (ROBONEXAI.IN CINEMATIC STYLE)
+   ========================================================================== */
+.sen-hero {
+  position: relative;
+  min-height: calc(100dvh - 115px);
+  min-height: calc(100svh - 115px);
+  isolation: isolate;
+  background: #081222;
+  padding: 2.5rem 0;
+}
+
+.sen-hero-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sen-hero-video {
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  will-change: transform;
+}
+
+.sen-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 18, 34, 0.90) 0%,
+    rgba(8, 18, 34, 0.72) 48%,
+    rgba(8, 18, 34, 0.42) 100%
+  );
+  pointer-events: none;
+}
+
+.sen-hero-glow {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(circle at 18% 25%, rgba(2, 132, 199, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 82% 75%, rgba(243, 112, 33, 0.16) 0%, transparent 48%);
+  pointer-events: none;
+}
+
+.sen-hero-card-glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@media (max-width: 1023.98px) {
+  .sen-hero {
+    min-height: auto;
+    padding: 1.75rem 0 2.25rem;
+  }
+
+  .sen-hero-video {
+    object-position: 60% center;
+  }
+
+  .sen-hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(8, 18, 34, 0.62) 0%,
+      rgba(8, 18, 34, 0.80) 48%,
+      rgba(8, 18, 34, 0.94) 100%
+    );
   }
 }

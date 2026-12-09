@@ -166,6 +166,7 @@ function init3DCanvas() {
    2. 3D Perspective Tilt on Mouse Movement
    ========================================================================== */
 function init3DTilt() {
+  if (window.matchMedia && !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
   const tiltCards = document.querySelectorAll('[data-3d-tilt]');
 
   tiltCards.forEach(card => {
@@ -261,9 +262,10 @@ function initFlipCards() {
     }, { passive: true });
 
     card.addEventListener('touchend', (e) => {
+      if (e.target.closest('.back-test-scroll-area') || e.target.closest('button') || e.target.closest('a')) return;
       const diffX = e.changedTouches[0].clientX - touchStartX;
       const diffY = e.changedTouches[0].clientY - touchStartY;
-      if (Math.abs(diffX) > 40 && Math.abs(diffX) > Math.abs(diffY) * 1.3) {
+      if (Math.abs(diffX) > 45 && Math.abs(diffX) > Math.abs(diffY) * 1.4) {
         if (diffX < 0) {
           card.classList.add('flipped');
         } else {
@@ -691,12 +693,6 @@ function initTimelineTree() {
 
     if (card) {
       card.addEventListener('click', toggleFloat);
-      // Support for instant iOS tap
-      card.addEventListener('touchend', (e) => {
-        if (!e.target.closest('button') && !e.target.closest('a')) {
-          toggleFloat(e);
-        }
-      }, { passive: true });
     }
     if (marker) {
       marker.addEventListener('click', toggleFloat);
@@ -1358,11 +1354,21 @@ function initSenAIDoctorBot() {
   function toggleChat(forceState) {
     const shouldOpen = typeof forceState === 'boolean' ? forceState : !chatWin.classList.contains('open');
     chatWin.classList.toggle('open', shouldOpen);
+    launcher.classList.toggle('is-hidden', shouldOpen);
     if (tooltip) tooltip.style.display = shouldOpen ? 'none' : '';
     if (shouldOpen) {
-      setTimeout(() => input.focus(), 180);
+      setTimeout(() => {
+        messagesBox.scrollTop = messagesBox.scrollHeight;
+        if (window.innerWidth >= 1024) input.focus();
+      }, 180);
     }
   }
+
+  input.addEventListener('focus', () => {
+    setTimeout(() => {
+      messagesBox.scrollTop = messagesBox.scrollHeight;
+    }, 280);
+  });
 
   toggleBtn.addEventListener('click', () => toggleChat());
   if (tooltip) tooltip.addEventListener('click', () => toggleChat(true));
