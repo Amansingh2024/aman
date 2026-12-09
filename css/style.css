@@ -89,7 +89,6 @@ body {
   -webkit-overflow-scrolling: touch;
   -webkit-tap-highlight-color: transparent;
 }
-}
 
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
@@ -1725,12 +1724,12 @@ body {
   }
 
   .top-bar-item {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.4rem !important;
-    color: #CBD5E1 !important;
-    text-decoration: none !important;
-    transition: color 0.2s ease !important;
+    align-items: center;
+    gap: 0.4rem;
+    color: #CBD5E1;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    white-space: nowrap;
   }
 
   .top-bar-item:hover {
