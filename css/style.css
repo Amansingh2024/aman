@@ -1015,7 +1015,7 @@ a:hover {
 
 .test-grid-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 1.5rem;
 }
 
@@ -2296,18 +2296,21 @@ body {
   box-sizing: border-box !important;
 }
 
-/* 8. Container & Section Boundaries (Prevent Horizontal Drift) */
+/* 8. Container & Section Boundaries (Safe for Sticky Header & iOS 3D Flip) */
 main,
 section,
-header,
 footer,
-.site-wrapper,
-.max-w-7xl,
-.container {
-  box-sizing: border-box !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  overflow-x: clip !important;
+.site-wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+.navbar-sticky-glass {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  z-index: 1000;
 }
 
 img,
@@ -2845,12 +2848,10 @@ svg {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(
-    90deg,
-    rgba(8, 18, 34, 0.90) 0%,
-    rgba(8, 18, 34, 0.72) 48%,
-    rgba(8, 18, 34, 0.42) 100%
-  );
+  background: linear-gradient(90deg,
+      rgba(8, 18, 34, 0.90) 0%,
+      rgba(8, 18, 34, 0.72) 48%,
+      rgba(8, 18, 34, 0.42) 100%);
   pointer-events: none;
 }
 
@@ -2881,11 +2882,9 @@ svg {
   }
 
   .sen-hero-overlay {
-    background: linear-gradient(
-      180deg,
-      rgba(8, 18, 34, 0.62) 0%,
-      rgba(8, 18, 34, 0.80) 48%,
-      rgba(8, 18, 34, 0.94) 100%
-    );
+    background: linear-gradient(180deg,
+        rgba(8, 18, 34, 0.62) 0%,
+        rgba(8, 18, 34, 0.80) 48%,
+        rgba(8, 18, 34, 0.94) 100%);
   }
 }

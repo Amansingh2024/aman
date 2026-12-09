@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initTimelineTree();
   initHeroTypewriter();
+  initHeroVideo();
   initSenAIDoctorBot();
 });
 
@@ -1370,6 +1371,17 @@ function initSenAIDoctorBot() {
     }, 280);
   });
 
+  // Resize chat cleanly above iPhone / Android virtual keyboard using visualViewport
+  if (window.visualViewport) {
+    const syncViewportHeight = () => {
+      if (window.innerWidth >= 1024 || !chatWin.classList.contains('open')) return;
+      const vh = window.visualViewport.height;
+      chatWin.style.maxHeight = `${Math.max(260, vh - 24)}px`;
+      messagesBox.scrollTop = messagesBox.scrollHeight;
+    };
+    window.visualViewport.addEventListener('resize', syncViewportHeight);
+  }
+
   toggleBtn.addEventListener('click', () => toggleChat());
   if (tooltip) tooltip.addEventListener('click', () => toggleChat(true));
   closeBtn.addEventListener('click', () => toggleChat(false));
@@ -1389,4 +1401,31 @@ function initSenAIDoctorBot() {
   });
 
   showWelcome();
+}
+
+/* ==========================================================================
+   11. iOS Safari & Android Hero Video Autoplay Helper
+   ========================================================================== */
+function initHeroVideo() {
+  const video = document.getElementById('hero-doctor-video');
+  if (!video) return;
+
+  video.muted = true;
+  video.defaultMuted = true;
+  video.playsInline = true;
+  video.setAttribute('playsinline', '');
+  video.setAttribute('webkit-playsinline', '');
+
+  const tryPlay = () => {
+    const p = video.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(() => {});
+    }
+  };
+
+  tryPlay();
+  video.addEventListener('loadedmetadata', tryPlay, { once: true });
+  document.addEventListener('touchstart', () => {
+    if (video.paused) tryPlay();
+  }, { once: true, passive: true });
 }
